@@ -1,0 +1,63 @@
+
+//synchronous
+
+// console.log('start');
+// console.log('middle');
+// console.log('end');
+
+// asynchronous
+// console.log('start');
+
+// //run for 1 time
+
+// setTimeout(()=>{
+//     console.log('middle run after 4sec')
+// },4000)
+// setTimeout(()=>{
+//     console.log('middle run after 2sec')
+// },2000)
+
+// console.log('end');
+
+// // setInterval()
+// let timer = 0;
+// let ID = setInterval(()=>{
+//     timer++;
+//     console.log(`timer:${timer}`)
+//     if(timer==10)
+//         clearInterval(ID)
+// },1000)
+
+//Promise
+
+// let p1 =  new Promise((resolve,reject)=>{
+//     console.log("i am promising");
+//     setTimeout(()=>{
+//     let data = "hii this is your data";
+//     let err = "sorry i am not haveing your data";
+//     // resolve(data);
+//     reject(err)
+//   },4000)
+// })
+
+// p1.then((data)=>{
+//    console.log(data);
+// }).catch((err)=>{
+//     console.log(err)
+// })
+
+
+// asynch-await
+
+async function Moviedata() {
+
+    try{
+     let response = await fetch("https://api.tvmaze.com/search/shows?q=girls");
+     let data = await response.json();
+     console.log(response);
+     console.log(data)
+    }catch(error){
+        console.log(error)
+    }
+}
+Moviedata()

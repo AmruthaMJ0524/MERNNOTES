@@ -1,0 +1,85 @@
+
+/* id selector */
+#special{
+     color: black;
+     background-color: aliceblue;
+     font-size: 30px;
+} 
+
+
+.amrutha{
+    color: black;
+    background-color: bisque;
+        font-size: 40px;
+}
+
+
+/*attribute*/
+a[herf="http://google.com"]{
+    font-size: 50px;
+    color: brown;
+}
+
+
+/* universal*/
+*{
+    margin: 0;
+    padding: 0;
+    background-color: aqua;
+    border: 2px solid  coral ;
+}
+/* combinator*/
+
+/* descended */{
+/* div h3{
+    font-size:30px ;
+    color: cornflowerblue; */
+}
+/* way1*/
+ div section article h3{
+    font-size:40px ;
+    color: blue;
+ }
+
+ /*pseudo class*/
+ /* haver*/
+ .box{
+    width:200px ;
+    height: 200px;
+    background-color: brown;
+  border-color: 2px solid black;
+ }
+
+ /* .box:haver{
+ background-color: aquamarine;
+border-color: blue;
+width: 100px;
+height: 100px;
+ } */
+
+ /*active*/
+ .box:active{
+    background-color: antiquewhite;
+  border-color: 10px solid black;
+  width: 100px;
+  height: 100px;
+ }
+
+ /* focus*/
+ input[type="text"]{
+    background-color: aqua;
+    font size: 200px;
+ }
+
+ input[type="text"]:focus{
+    background-color: cornflowerblue;
+ }
+ .container{
+    width: 250px;
+    height: 250px;
+   /* background-color:rgb(red, green, rgb(82, 82, 218));*/
+   background-color: rgb(red, rgb(42, 194, 42), blue);
+   background-color: #2faf22;
+   background-color: rgb(200, 255, 100,0.5);
+
+ }
